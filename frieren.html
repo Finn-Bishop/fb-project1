@@ -27,6 +27,14 @@
     </nav>
   </header>
 
+  <!--
+    UNIQUE ELEMENT: <iframe>
+    What:  The <iframe> (inline frame) element embeds a separate web page inside the current page,
+           like a small browser window.
+    Where: At the top of frieren.html, above the character cards.
+    How:   It shows the Frieren Fandom wiki so visitors can browse it without leaving the site.
+           The title attribute describes the frame for screen readers.
+  -->
   <iframe class="card-container" src="https://frieren.fandom.com/wiki/Frieren_Wiki" title="Fandom"></iframe>
   <main class="card-container">
     <article class="card">
@@ -36,16 +44,24 @@
       <h2 class="card-title">Frieren</h2>
     </article>
 
+    <!--
+      UNIQUE ATTRIBUTE: referrerpolicy
+      What:  The referrerpolicy attribute controls how much of this page's address the browser sends
+             (in the Referer header) when it requests a resource from another website.
+      Where: On the Fern and Stark <img> tags below, the two images loaded from Google's servers.
+      How:   "no-referrer" means the browser doesn't tell Google which page is showing the image,
+             so the site doesn't leak its visitors' browsing to a third party.
+    -->
     <article class="card">
       <a href="https://frieren.fandom.com/wiki/Fern" target="_blank">
-        <img class="card-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmlg4w6QI59RaXKoT7PkvRO2gHUEBxzmLQ5rfgbE-m3Q&s=10" alt="Fern">
+        <img class="card-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmlg4w6QI59RaXKoT7PkvRO2gHUEBxzmLQ5rfgbE-m3Q&s=10" alt="Fern" referrerpolicy="no-referrer">
       </a>
       <h2 class="card-title">Fern</h2>
     </article>
 
     <article class="card">
       <a href="https://frieren.fandom.com/wiki/Stark" target="_blank">
-        <img class="card-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2HTSfg-852VbUORBgFg5fyC8307bYvfeataJVe5JYf-F0BPnkZAZFJHk&s=10" alt="Stark">
+        <img class="card-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2HTSfg-852VbUORBgFg5fyC8307bYvfeataJVe5JYf-F0BPnkZAZFJHk&s=10" alt="Stark" referrerpolicy="no-referrer">
       </a>
       <h2 class="card-title">Stark</h2>
     </article>

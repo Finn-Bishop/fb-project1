@@ -8,7 +8,7 @@
 </head>
 <body>
     <header>
-    <div class="logo" autofocus>BASED ANIME</div>
+    <div class="logo">BASED ANIME</div>
     <nav>
       <a href="abyss.html">Made in Abyss</a>
       <a href="frieren.html">Frieren</a>
@@ -26,8 +26,23 @@
         }
     </style>
 
+  <!--
+    UNIQUE ELEMENT: <summary>
+    What:  The <summary> element is the always-visible heading of a <details> box. Clicking it
+           opens or closes the rest of the box. The open attribute on <details> makes it start expanded.
+    Where: In the "summary-box" above the character cards on titan.html.
+    How:   It holds a short, joking plot summary of Attack on Titan that visitors can collapse.
+
+    UNIQUE ATTRIBUTE: autofocus
+    What:  The autofocus global attribute tells the browser to move keyboard focus to that element as
+           soon as the page loads. It only works on elements that can take focus, like links, buttons
+           and <summary>. Only one element per page should have it.
+    Where: On the <summary> tag below.
+    How:   Keyboard users can press Enter or Space right away to collapse or expand the plot summary
+           without tabbing to it first.
+  -->
   <details class="summary-box" open>
-    <summary>Attack on Titan using the &lt;summary&gt; element</summary>
+    <summary autofocus>Attack on Titan using the &lt;summary&gt; element</summary>
     <p>A bunch of giant people called "titans" are wandering around eating people! How the hell are the main characters supposed to fight them? Tldr: they strapped a bunch of giant knives and cables on themselves to hit them and hopefully not get eaten :D</p>
   </details>
 
@@ -48,7 +63,7 @@
 
     <article class="card">
       <a href="https://attackontitan.fandom.com/wiki/Armin_Arlert" target="_blank">
-        <img class="card-image" src="images/AoT Characters/arminsquare.jpg" alt="Armin Arlert">
+        <img class="card-image" src="images/AoT Characters/arminSquare.jpg" alt="Armin Arlert">
       </a>
       <h2 class="card-title">Armin</h2>
     </article>

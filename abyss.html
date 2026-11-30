@@ -33,6 +33,14 @@
             <span>CSS using the &lt;code&gt; tag</span>
             <button class="copy-button" type="button">Copy</button>
             </div>
+            <!--
+              UNIQUE ELEMENT: <code>
+              What:  The <code> element marks its text as a piece of computer code. Browsers show it in a
+                     monospace font. Wrapping it in <pre> keeps the line breaks and spacing exactly as typed.
+              Where: Inside the "code-example" section at the top of abyss.html.
+              How:   It shows the real CSS rule that lays out the character cards on this page. Each part
+                     of the rule is wrapped in a token-* span so cards.css can colour it like a code editor.
+            -->
             <!-- Lines inside <pre> keep their exact spacing, so they are not indented to match the HTML -->
             <pre><code><span class="token-comment">/* Cards flow left to right and wrap onto a new row when they run out of space */</span>
             <span class="token-selector">.card-container</span> {
